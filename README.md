@@ -2,9 +2,13 @@
 
 A made-up app that shows how a secret travels
 
+![An engineer types a secret value on a laptop, where the command pave seals it for one app in one environment. Pave carries the sealed value and can't open it. In the cluster where the app runs, the letterbox opens it and stores it, and the app gets it at its next start.](docs/drawings/secret.png)
+
+*Its source is [secret.drawio](docs/drawings/secret.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 `GET /hello/Yuki` greets Yuki.
 
-It belongs to the team checkout. Who may call it stands in [app.yaml](app.yaml), and what it promises stands in [openspec/](openspec/).
+It belongs to the team Checkout. Who may call it stands in [app.yaml](app.yaml), and what it promises stands in [openspec/](openspec/).
 
 ## Try it
 
