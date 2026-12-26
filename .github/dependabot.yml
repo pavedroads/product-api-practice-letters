@@ -1,4 +1,4 @@
-# What Dependabot looks at here. The words come from org/settings/dependabot.yml, and only that file says it.
+# What Dependabot looks at here. The words come from company-org/settings/dependabot.yml, and only that file says it.
 version: 2
 updates:
   - package-ecosystem: npm
